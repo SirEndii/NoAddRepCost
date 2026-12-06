@@ -1,5 +1,5 @@
 modLoader = "javafml"
-loaderVersion = "[47,)"
+loaderVersion = "[1,)"
 license = "All Rights Reserved"
 
 [[mods]]
@@ -11,16 +11,19 @@ description = '''
 Disables the additional repair costs system in Minecraft with anvils. No more 'Too Expensive' in your anvil GUI.
 '''
 
+[[mixins]]
+config = "NoAddRepCost-common.mixins.json"
+
 [[dependencies.noaddrepcost]]
-modId = "forge"
-mandatory = true
-versionRange = "[47,)"
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.noaddrepcost]]
 modId = "minecraft"
-mandatory = true
-versionRange = "[1.20.1,1.21)"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
 ordering = "NONE"
 side = "BOTH"
