@@ -16,11 +16,12 @@
     ]
   },
   "mixins": [
-    "NoAddRepCost-common.mixins.json"
+    "NoAddRepCost-common.mixins.json",
+    "NoAddRepCost-fabric.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.16.0",
-    "minecraft": "~1.21.1",
+    "minecraft": "~1.21.8",
     "java": ">=21"
   }
 }
