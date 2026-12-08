@@ -3,19 +3,24 @@
   "id": "noaddrepcost",
   "version": "${version}",
   "name": "NoAddRepCost",
-  "description": "",
-  "authors": [],
+  "description": "Disables the additional repair costs system in Minecraft with anvils. No more 'Too Expensive' in your anvil GUI.",
+  "authors": [
+    "Srendi"
+  ],
   "contact": {},
   "license": "MIT",
-  "icon": "icon.png",
   "environment": "*",
-  "entrypoints": {},
+  "entrypoints": {
+    "main": [
+      "de.srendi.noaddrepcost.fabric.NoAddRepCostFabric"
+    ]
+  },
   "mixins": [
-    "NoAddRepCost.mixins.json",
     "NoAddRepCost-common.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.14.19",
-    "minecraft": ">=1.18.2"
+    "fabricloader": ">=0.14.0",
+    "minecraft": ">=1.19 <=1.19.2",
+    "java": ">=17"
   }
 }
